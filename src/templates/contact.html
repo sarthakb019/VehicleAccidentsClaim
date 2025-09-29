@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>New Contact Form Submission</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      body { font-family: Arial, sans-serif; color: #2E5266; }
+      .label { font-weight: bold; }
+      .box { padding: 12px; border: 1px solid #e5e7eb; border-radius: 6px; background: #f9fafb; }
+    </style>
+  </head>
+  <body>
+    <h2>New Contact Form Submission</h2>
+    <p><span class="label">Name:</span> {{from_name}}</p>
+    <p><span class="label">Email:</span> {{from_email}}</p>
+    <p><span class="label">Phone:</span> {{phone}}</p>
+    <p><span class="label">Country:</span> {{country}}</p>
+    <p class="label">Additional Info</p>
+    <div class="box">{{additional_info}}</div>
+  </body>
+  </html>
+
+

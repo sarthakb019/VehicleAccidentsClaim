@@ -1,0 +1,47 @@
+/* Marquee container styles */
+.marquee-container {
+  width: 100%;
+  overflow: hidden;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  padding: 16px 0;
+}
+
+/* Marquee animation */
+.marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 15s linear infinite;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-item {
+  display: flex;
+  align-items: center;
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin-right: 48px;
+  color: #333;
+  white-space: nowrap;
+}
+
+.one-medical-logo {
+  font-size: 1.5rem;
+  margin-right: 8px;
+  color: #0077ff;
+}
+
+.cleveland-logo {
+  font-size: 1.2rem;
+  margin-right: 8px;
+  color: #00a19a;
+}

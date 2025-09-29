@@ -1,0 +1,16 @@
+@import "leaflet/dist/leaflet.css";
+/* src/App.css */
+.leaflet-container {
+    height: 100vh;
+    width: 100%;
+  }
+
+body {
+  padding-top: 64px !important; /* For mobile - matches h-16 */
+}
+
+@media (min-width: 1024px) {
+  body {
+    padding-top: 80px !important; /* For desktop - matches lg:h-20 */
+  }
+}
